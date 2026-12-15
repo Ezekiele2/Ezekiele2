@@ -40,7 +40,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://ezekiel-billona.vercel.app/projects/veripay"><img src="https://ezekiel-billona.vercel.app/images/projects_veripay-app.webp" alt="Veripay payroll dashboard"/></a>
-      <h4>💸 Veripay <img alt="Live" src="https://img.shields.io/badge/-live-2ea44f?style=flat-square"/></h4>
+      <h4>💸 Veripay <a href="https://www.veripay.pro"><img alt="Veripay is live: open the site" src="https://img.shields.io/badge/-live-2ea44f?style=flat-square"/></a></h4>
       Payroll and HR with IoT fingerprint attendance.<br/>
       <sub>React · TypeScript · Supabase</sub><br/>
       <a href="https://www.veripay.pro">Live site</a> · <a href="https://ezekiel-billona.vercel.app/projects/veripay">Case study</a>
