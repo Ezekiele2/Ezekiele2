@@ -1,5 +1,5 @@
 <!-- Header banner -->
-<img width="100%" alt="Ezekiel Billona — Front-end developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0d0e,55:802528,100:c2474b&height=190&section=header&text=Ezekiel%20Billona&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Front-end%20developer%20%E2%80%A2%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20AV%20control&descAlignY=58&descSize=17&animation=fadeIn"/>
+<a href="https://ezekiel-billona.vercel.app"><img width="100%" alt="Ezekiel Billona — Front-end developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0d0e,55:802528,100:c2474b&height=190&section=header&text=Ezekiel%20Billona&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Front-end%20developer%20%E2%80%A2%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20AV%20control&descAlignY=58&descSize=17&animation=fadeIn"/></a>
 
 <p align="center">
   <a href="https://ezekiel-billona.vercel.app">
@@ -98,4 +98,4 @@
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Ezekiele2/Ezekiele2/output/github-snake.svg"/>
 </picture>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:c2474b,45:802528,100:2a0d0e&height=110&section=footer"/>
+<a href="https://ezekiel-billona.vercel.app"><img width="100%" alt="Visit my portfolio" src="https://capsule-render.vercel.app/api?type=waving&color=0:c2474b,45:802528,100:2a0d0e&height=110&section=footer"/></a>
