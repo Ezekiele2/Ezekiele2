@@ -31,7 +31,7 @@
   <img alt="React, Next.js, TypeScript, Tailwind, Flutter, Dart, Supabase, Figma, Docker, Git" src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,flutter,dart,supabase,figma,docker,git&perline=10"/>
 </p>
 <p align="center">
-  <img alt="AV control: AMX by HARMAN, MUSE, NetLinx, TPDesign, ATEN VK" src="./assets/av-stack.svg" width="720"/>
+  <img alt="AV control: AMX, MUSE, NetLinx, TPDesign, HARMAN, ATEN" src="./assets/av-stack.svg" width="722"/>
 </p>
 
 ### 🚀 Featured work
