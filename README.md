@@ -31,7 +31,7 @@
   <a href="https://ezekiel-billona.vercel.app/#skills"><img alt="React, Next.js, TypeScript, Tailwind, Flutter, Dart, Supabase, Figma, Docker, Git" src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,flutter,dart,supabase,figma,docker,git&perline=10"/></a>
 </p>
 <p align="center">
-  <img alt="AV control: AMX, MUSE, NetLinx, TPDesign, HARMAN, ATEN" src="./assets/av-stack.svg" width="722"/>
+  <a href="https://ezekiel-billona.vercel.app/projects/hotel-function-rooms"><img alt="AV control: AMX, MUSE, NetLinx, TPDesign, HARMAN, ATEN" src="./assets/av-stack.svg" width="722"/></a>
 </p>
 
 ### 🚀 Featured work
@@ -93,9 +93,11 @@
 
 ### 🐍 My contributions
 
+<a href="https://github.com/Ezekiele2?tab=repositories">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ezekiele2/Ezekiele2/output/github-snake-dark.svg"/>
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Ezekiele2/Ezekiele2/output/github-snake.svg"/>
 </picture>
+</a>
 
 <a href="https://ezekiel-billona.vercel.app"><img width="100%" alt="Visit my portfolio" src="https://capsule-render.vercel.app/api?type=waving&color=0:c2474b,45:802528,100:2a0d0e&height=110&section=footer"/></a>
