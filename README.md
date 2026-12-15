@@ -31,9 +31,7 @@
   <img alt="React, Next.js, TypeScript, Tailwind, Flutter, Dart, Supabase, Figma, Docker, Git" src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,flutter,dart,supabase,figma,docker,git&perline=10"/>
 </p>
 <p align="center">
-  <img alt="AMX MUSE" src="https://img.shields.io/badge/AMX_MUSE-touch_panels-802528?style=flat-square"/>
-  <img alt="NetLinx" src="https://img.shields.io/badge/NetLinx-control-802528?style=flat-square"/>
-  <img alt="TPDesign" src="https://img.shields.io/badge/TPDesign-UI-802528?style=flat-square"/>
+  <img alt="AV control: AMX by HARMAN, MUSE, NetLinx, TPDesign, ATEN VK" src="./assets/av-stack.svg" width="720"/>
 </p>
 
 ### 🚀 Featured work
