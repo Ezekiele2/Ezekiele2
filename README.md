@@ -79,6 +79,7 @@
 |---|---|---|
 | 🥗 **KALORI** | Calorie, macro and activity tracker (Flutter) | [Showcase + real code](https://github.com/Ezekiele2/kalori-showcase) |
 | 🍎 **CalorEase** | Friendly calorie and meal planner for phones and tablets (Flutter) | [Showcase + real code](https://github.com/Ezekiele2/calorease-showcase) |
+| 🎛️ **Demo Boardroom** | Original AMX control program for a fictional boardroom, in NetLinx and MUSE (Node-RED), with a device emulator | [Full code](https://github.com/Ezekiele2/demo-boardroom-showcase) |
 | 🗂️ **All projects** | Web, mobile and AV case studies | [Portfolio](https://ezekiel-billona.vercel.app/projects) |
 
 </details>
